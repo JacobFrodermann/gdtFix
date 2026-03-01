@@ -1,0 +1,8 @@
+github.com/kelseyhightower/envconfig v1.4.0 h1:Im6hONhd3pLkfDFsbRgu68RDNkGF1r3dvMUtDTo2cv8=
+github.com/kelseyhightower/envconfig v1.4.0/go.mod h1:cccZRl6mQpaq41TPp5QxidR+Sa3axMbJDNb//FQX6Gg=
+github.com/spiretechnology/go-watchdir v1.1.1 h1:g6nHlb8cM8RvOH60lp1dEJYDKhdSP4IEL+6n/fmkA8M=
+github.com/spiretechnology/go-watchdir v1.1.1/go.mod h1:VxedYvAGmCKWfN0UnbA+dkl6+8W2xEmg4DgbRFl3kyo=
+github.com/spiretechnology/go-watchdir/v2 v2.3.3 h1:qn5tw6j2cjwvoeD0Er6qR6r1zXFQ9cUWbx6G4YUvbzA=
+github.com/spiretechnology/go-watchdir/v2 v2.3.3/go.mod h1:GHKa/o4HA/XEXgRNqLYj4hBBhRniSZOAwIMGfznl3Nw=
+golang.org/x/sync v0.16.0 h1:ycBJEhp9p4vXvUZNszeOq0kGTPghopOL8q0fq3vstxw=
+golang.org/x/sync v0.16.0/go.mod h1:1dzgHSNfp02xaA81J2MS99Qcpr2w7fw1gpm99rleRqA=

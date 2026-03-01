@@ -1,0 +1,15 @@
+{
+    "configurations": [
+    {
+        "name": "Launch file",
+        "type": "go",
+        "request": "launch",
+        "mode": "debug",
+        "program": "${file}",
+        "env": {
+            "GDTFIX_INPUTDIR": "${workspaceFolder}/testIN",
+            "GDTFIX_OUTPUTDIR": "${workspaceFolder}/testOUT"
+        }
+    }
+    ]
+}
